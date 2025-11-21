@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-lab/static/css/main.f1530c41.css",
+    "main.js": "/react-lab/static/js/main.1620febe.js",
+    "index.html": "/react-lab/index.html",
+    "main.f1530c41.css.map": "/react-lab/static/css/main.f1530c41.css.map",
+    "main.1620febe.js.map": "/react-lab/static/js/main.1620febe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f1530c41.css",
+    "static/js/main.1620febe.js"
+  ]
+}
